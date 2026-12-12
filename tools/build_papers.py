@@ -48,6 +48,8 @@ SLUGS = [
     "quad-locomanip",
     "tacloco",
     "vitaforce",
+    "yubi-in-the-dark",
+    "tactile-vs-vision",
     "taccorl",
     "wt-umi",
     "hipi",
