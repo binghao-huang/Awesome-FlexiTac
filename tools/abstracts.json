@@ -281,10 +281,10 @@
     "abstract": "Humans manipulate objects inside bags or pockets by touch, without looking. Learning such behaviors requires demonstrations that capture manipulation actions and their associated contact information. To this end, we equip YUBI, an existing finger-driven hand-held gripper, with FlexiTac tactile sensors to collect synchronized visual-tactile demonstrations without a robot. We train a multimodal policy on these demonstrations, combining visual observations with a hand-centric tactile history that captures gripper-object contact. In a task where the robot retrieves a bottle through a narrow box opening, incorporating tactile sensing increases the grasp success rate from 40% to 80% and reduces the time to grasp by 64.2% compared with the baseline without touch. These findings highlight visual-tactile data collection and multimodal policy learning as promising foundations for manipulation under limited vision.",
     "affiliations": "Institute of Science Tokyo; AI Robot Association (AIRoA); Tohoku University / RIKEN",
     "isSummary": false,
-    "notes": "Abstract verbatim from the paper PDF supplied by the site owner (OpenReview id MV1N32J7IQ; 6 pages, CoRL 2026 template, no main-conference footer, so listed as a CoRL 2026 workshop paper; the specific workshop is not named in the PDF). OpenReview blocks automated fetches, so the first-page hero was rendered from the supplied PDF with pdftoppm and the teaser is the Fig. 1(a) photo (YUBI with FlexiTac), supplied by the site owner. Authors: Yuma Shin, Takehiko Ohkawa, Makoto Sugiura, Takuya Okubo, Asako Kanezaki, Kei Ota*, Rei Kawakami* (*equal advising). Built with FlexiTac: Fig. 1 '(a) YUBI with a FlexiTac array under each jaw'; Sec. 3 'One array sits under the anti-slip rubber of each jaw, and the robot gripper carries the same sensors in the same place' (12 x 32 taxels at 2 mm pitch). The policy fine-tunes pi0.5 with a hand-centric tactile history.",
+    "notes": "Abstract verbatim from the paper PDF supplied by the site owner (OpenReview id MV1N32J7IQ; 6 pages, CoRL 2026 template, no main-conference footer, listed as a CoRL 2026 workshop paper: it is P26 in the accepted papers of The UMI Arena workshop, umi-arena.airoa.io/accepted.html). OpenReview blocks automated fetches, so the first-page hero was rendered from the supplied PDF with pdftoppm and the teaser is the Fig. 1(a) photo (YUBI with FlexiTac), supplied by the site owner. Authors: Yuma Shin, Takehiko Ohkawa, Makoto Sugiura, Takuya Okubo, Asako Kanezaki, Kei Ota*, Rei Kawakami* (*equal advising). Built with FlexiTac: Fig. 1 '(a) YUBI with a FlexiTac array under each jaw'; Sec. 3 'One array sits under the anti-slip rubber of each jaw, and the robot gripper carries the same sensors in the same place' (12 x 32 taxels at 2 mm pitch). The policy fine-tunes pi0.5 with a hand-centric tactile history.",
     "sourceUrl": "https://openreview.net/forum?id=MV1N32J7IQ",
     "tldr": "Puts FlexiTac under both jaws of the YUBI hand-held gripper and the robot gripper, then adds a hand-centric tactile history to pi0.5; touch doubles grasp success (40% to 80%) when retrieving a bottle from a dark box.",
-    "venueFull": "Conference on Robot Learning (CoRL) 2026, Workshop",
+    "venueFull": "The UMI Arena: From Handheld Devices to Real-World Policies, CoRL 2026 Workshop",
     "verified": true
   },
   {
@@ -297,6 +297,18 @@
     "sourceUrl": "https://arxiv.org/abs/2611.10490",
     "tldr": "Mounts two FlexiTac arrays on compliant gripper fingers and feeds them to an ACT policy with no wrist images; touch beats a wrist camera on all three contact-rich tasks (+31.7 to +60.0 pp vs +18.3 to +28.3 pp over vision without a wrist camera).",
     "venueFull": "3rd Workshop on Dexterous Manipulation: Full-Stack Robotics on Learning and Design, CoRL 2026 · arXiv:2611.10490",
+    "verified": true
+  },
+  {
+    "id": "trimi",
+    "abstractFound": true,
+    "abstract": "TriMI is a tri-modal manipulation interface for direct demonstration, joint-level haptic teleoperation, and robotic execution. Its four-finger design provides 13 degrees of freedom: four in the thumb and three in each of the remaining fingers. With a bill of materials cost of approximately USD 800, excluding the tracking device and wrist camera, TriMI enables operators to collect demonstrations through direct physical interaction, teleoperate robotic hands with joint-level haptic feedback, and execute learned manipulation policies. We evaluated a diffusion policy trained on the collected direct demonstrations, achieving 18 successful trials out of 20 for cube pick-and-place (90%) and 12 out of 16 for cap unscrewing (75%). A full open-source release is coming soon.",
+    "affiliations": "UCLA; UC Berkeley",
+    "isSummary": false,
+    "notes": "Abstract verbatim from the project page https://trimi-hand.github.io/ (no paper PDF yet; arXiv and GitHub marked 'coming soon'). Authors and marks from the project page: Mingzhang Zhu*, Beom Jun Kim*, Quanyou Wang†, Jonathan Liu†, Alden Copps, Alvin Zhu, Daniel Koh, Dennis Hong (* and †: equal contribution); UCLA, Alvin Zhu UC Berkeley. Venue: device D13 in the accepted devices of The UMI Arena workshop, CoRL 2026 (umi-arena.airoa.io/accepted.html, listed there as 'TRIMI: ... and Autonomous Manipulation'); the project page shows 'CoRL UMI Arena Top 3 Finalist'. Built with FlexiTac per the site owner; the page's interactive hardware viewer shows a 'Tactile sensor' in each tactile finger cot and a 'Tactile sensor board'. Teaser: the site owner's screen recording of the fingertip exploded view, resampled to 30 fps, cropped to 16:9 (site UI buttons removed) and encoded as H.264. No first-page hero: the detail page falls back to the teaser.",
+    "sourceUrl": "https://trimi-hand.github.io/",
+    "tldr": "A wearable four-finger, 13-DoF hand interface (about USD 800 BOM) with tactile finger cots that serves direct demonstration, joint-level haptic teleoperation and robotic execution; diffusion policies reach 90% on cube pick-and-place and 75% on cap unscrewing.",
+    "venueFull": "The UMI Arena: From Handheld Devices to Real-World Policies, CoRL 2026 Workshop (Device Track)",
     "verified": true
   },
   {

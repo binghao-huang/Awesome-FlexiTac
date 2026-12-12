@@ -50,6 +50,7 @@ SLUGS = [
     "vitaforce",
     "yubi-in-the-dark",
     "tactile-vs-vision",
+    "trimi",
     "taccorl",
     "wt-umi",
     "hipi",
